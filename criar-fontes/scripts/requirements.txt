@@ -1,0 +1,18 @@
+# Dependências do pipeline da skill criar-fontes (Python 3.11–3.13; evite 3.14 por falta de wheels)
+# Leitura das folhas (PDF/imagens) e visão computacional
+numpy
+scipy
+opencv-python-headless
+scikit-image
+Pillow
+pymupdf
+# Engenharia de fontes: UFO, compilação, fonte variável
+fonttools[ufo,unicode]
+ufoLib2
+fontmake
+skia-pathops
+glyphsets
+uharfbuzz
+# Build oficial do Google Fonts
+gftools
+# O verificador (fontbakery) conflita com o gftools: instale em outro venv (requirements-qa.txt)
